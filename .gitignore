@@ -1,0 +1,29 @@
+
+# Build and distribution outputs
+/build/
+/build-*/
+/out/
+/dist/
+/results/
+
+# Generated test evidence
+/evidence/
+
+# Windows compiled binaries
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE files
+.vs/
+.idea/
